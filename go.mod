@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/at-wat/ebml-go v0.19.5
 	github.com/go-avkit/avkit v0.25.1
-	github.com/go-avkit/decode v0.20.3
+	github.com/go-avkit/decode v0.20.4
 	github.com/go-simd/crc64 v0.3.2
 )
 
@@ -16,12 +16,12 @@ require (
 	github.com/go-avkit/bitstream v0.4.0 // indirect
 	github.com/go-avkit/h264 v0.15.0 // indirect
 	github.com/go-avkit/h265 v0.24.2 // indirect
-	github.com/go-avkit/vpx v0.5.0 // indirect
+	github.com/go-avkit/vpx v0.5.2 // indirect
 	github.com/go-dsp/signal v0.2.0 // indirect
 	github.com/go-fft/fft v0.45.0 // indirect
 	github.com/go-numerics/special v0.4.0 // indirect
 	github.com/go-simd/floats v0.44.0 // indirect
-	github.com/go-videodsp/kernels v0.25.0 // indirect
+	github.com/go-videodsp/kernels v0.26.0 // indirect
 	github.com/icza/bitio v1.1.0 // indirect
 	github.com/mewkiz/flac v1.0.14 // indirect
 	github.com/mewkiz/pkg v0.0.0-20250417130911-3f050ff8c56d // indirect
